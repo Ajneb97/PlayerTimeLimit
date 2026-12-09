@@ -109,11 +109,12 @@ public class PlayerTimeLimit extends JavaPlugin {
 			case "26.1","26.1.1","26.1.2" -> serverVersion = ServerVersion.v26_1;
 			case "26.2" -> serverVersion = ServerVersion.v26_2;
 			case "26.3" -> serverVersion = ServerVersion.v26_3;
+			case "26.4" -> serverVersion = ServerVersion.v26_4;
             default -> {
                 try {
                     serverVersion = ServerVersion.valueOf(packageName.replace("org.bukkit.craftbukkit.", ""));
                 } catch (Exception e) {
-                    serverVersion = ServerVersion.v26_3;
+                    serverVersion = ServerVersion.v26_4;
                 }
             }
         }
