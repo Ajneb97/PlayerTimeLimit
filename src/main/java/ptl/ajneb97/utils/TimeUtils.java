@@ -27,7 +27,7 @@ public class TimeUtils {
 			totalMin = totalMin - 60 * totalHour;
 		}
 
-		if (totalHour > 24) {
+		if (totalHour >= 24) {
 			totalHour = totalHour - 24 * totalDay;
 		}
 
